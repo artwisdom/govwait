@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-24T14:11:10.060Z",
+  "generated_at": "2026-11-27T14:11:01.295Z",
   "entities": 2314,
-  "observations": 22916,
+  "observations": 24842,
   "forward_looking_estimates": 14680,
   "forward_looking_snapshots": 4,
   "jurisdictions": [
@@ -51,8 +51,8 @@
       "name": "IRCC processing times (non-country categories)",
       "collection_status": "active",
       "collection_status_since": null,
-      "observations": 209,
-      "latest_effective_date": "2026-11-18"
+      "observations": 228,
+      "latest_effective_date": "2026-11-25"
     },
     "ircc-passport": {
       "name": "Canadian passport processing times",
@@ -65,8 +65,8 @@
       "name": "IRCC Check Processing Times data",
       "collection_status": "active",
       "collection_status_since": null,
-      "observations": 20977,
-      "latest_effective_date": "2026-11-18"
+      "observations": 22884,
+      "latest_effective_date": "2026-11-25"
     },
     "udi-waiting-times": {
       "name": "Norway immigration waiting times",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T14:11:09.752Z",
+  "generated_at": "2026-11-27T14:11:00.988Z",
   "pass": true,
   "checks": [
     {
@@ -45,7 +45,7 @@
     {
       "name": "coverage-ircc-ptime",
       "pass": true,
-      "detail": "20977 observations (floor 1200)"
+      "detail": "22884 observations (floor 1200)"
     },
     {
       "name": "collection-active-ircc-ptime",
@@ -75,7 +75,7 @@
     {
       "name": "coverage-ircc-noncountry",
       "pass": true,
-      "detail": "209 observations (floor 15)"
+      "detail": "228 observations (floor 15)"
     },
     {
       "name": "collection-active-ircc-noncountry",
@@ -140,32 +140,32 @@
     {
       "name": "coverage-total",
       "pass": true,
-      "detail": "23018 total observations (floor 300)"
+      "detail": "24944 total observations (floor 300)"
     },
     {
       "name": "staleness-ircc-ptime",
       "pass": true,
-      "detail": "latest effective_date 2026-11-18 is 6d old (max 45)"
+      "detail": "latest effective_date 2026-11-25 is 2d old (max 45)"
     },
     {
       "name": "staleness-ircc-forward-looking",
       "pass": true,
-      "detail": "latest effective_date 2026-11-17 is 7d old (max 62)"
+      "detail": "latest effective_date 2026-11-17 is 10d old (max 62)"
     },
     {
       "name": "staleness-govuk-visa-times",
       "pass": true,
-      "detail": "latest effective_date 2026-09-09 is 76d old (max 120)"
+      "detail": "latest effective_date 2026-09-09 is 79d old (max 120)"
     },
     {
       "name": "staleness-ircc-noncountry",
       "pass": true,
-      "detail": "latest effective_date 2026-11-18 is 6d old (max 45)"
+      "detail": "latest effective_date 2026-11-25 is 2d old (max 45)"
     },
     {
       "name": "staleness-govuk-inuk-times",
       "pass": true,
-      "detail": "latest effective_date 2026-09-09 is 76d old (max 500)"
+      "detail": "latest effective_date 2026-09-09 is 79d old (max 500)"
     },
     {
       "name": "volatility-guard",

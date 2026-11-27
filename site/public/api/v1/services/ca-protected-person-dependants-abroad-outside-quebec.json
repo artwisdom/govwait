@@ -3,7 +3,7 @@
  "service_name": "Dependants abroad of protected persons — outside Quebec",
  "jurisdiction": "CA",
  "count": 1,
- "generated_at": "2026-11-24T14:11:10.060Z",
+ "generated_at": "2026-11-27T14:11:01.295Z",
  "records": [
   {
    "entity_id": "ca-protected-person-dependants-abroad-outside-quebec",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-11-24T14:04:16.028Z",
+   "source_last_verified_at": "2026-11-27T14:04:05.623Z",
    "latest": {
     "value_raw": "About 46 months",
     "value_days": 1400.24,
