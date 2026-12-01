@@ -3,7 +3,7 @@
  "service_name": "Work permit extension",
  "jurisdiction": "CA",
  "count": 1,
- "generated_at": "2026-11-27T14:11:01.295Z",
+ "generated_at": "2026-12-01T14:12:15.042Z",
  "records": [
   {
    "entity_id": "ca-work-permit-extension",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-11-27T14:04:09.603Z",
+   "source_last_verified_at": "2026-12-01T14:05:24.148Z",
    "latest": {
     "value_raw": "118 days",
     "value_days": 118,

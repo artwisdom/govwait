@@ -4,7 +4,7 @@
  "version": "1",
  "date_published": "2026-08-21",
  "date_modified": "2026-11-25",
- "generated_at": "2026-11-27T14:11:01.295Z",
+ "generated_at": "2026-12-01T14:12:15.042Z",
  "landing_page": "https://govwait.com/data/",
  "stats": {
   "current_routes": 2314,
@@ -135,7 +135,7 @@
    "collection_status": "active",
    "collection_status_since": null,
    "collection_status_note": null,
-   "last_successful_verification_at": "2026-11-27T14:04:20.395Z"
+   "last_successful_verification_at": "2026-12-01T14:05:34.282Z"
   },
   {
    "id": "govuk-passport",
@@ -147,7 +147,7 @@
    "collection_status": "active",
    "collection_status_since": null,
    "collection_status_note": null,
-   "last_successful_verification_at": "2026-11-27T14:04:23.230Z"
+   "last_successful_verification_at": "2026-12-01T14:05:37.279Z"
   },
   {
    "id": "govuk-visa-times",
@@ -159,7 +159,7 @@
    "collection_status": "active",
    "collection_status_since": null,
    "collection_status_note": null,
-   "last_successful_verification_at": "2026-11-27T14:04:17.393Z"
+   "last_successful_verification_at": "2026-12-01T14:05:31.280Z"
   },
   {
    "id": "inz-processing-times",
@@ -171,7 +171,7 @@
    "collection_status": "active",
    "collection_status_since": null,
    "collection_status_note": null,
-   "last_successful_verification_at": "2026-11-27T14:11:00.761Z"
+   "last_successful_verification_at": "2026-12-01T14:12:14.638Z"
   },
   {
    "id": "ircc-forward-looking",
@@ -183,7 +183,7 @@
    "collection_status": "active",
    "collection_status_since": null,
    "collection_status_note": null,
-   "last_successful_verification_at": "2026-11-27T14:04:05.623Z"
+   "last_successful_verification_at": "2026-12-01T14:05:21.198Z"
   },
   {
    "id": "ircc-noncountry",
@@ -195,7 +195,7 @@
    "collection_status": "active",
    "collection_status_since": null,
    "collection_status_note": null,
-   "last_successful_verification_at": "2026-11-27T14:04:09.603Z"
+   "last_successful_verification_at": "2026-12-01T14:05:24.148Z"
   },
   {
    "id": "ircc-passport",
@@ -207,7 +207,7 @@
    "collection_status": "active",
    "collection_status_since": null,
    "collection_status_note": null,
-   "last_successful_verification_at": "2026-11-27T14:04:13.601Z"
+   "last_successful_verification_at": "2026-12-01T14:05:28.156Z"
   },
   {
    "id": "ircc-ptime",
@@ -219,7 +219,7 @@
    "collection_status": "active",
    "collection_status_since": null,
    "collection_status_note": null,
-   "last_successful_verification_at": "2026-11-27T14:04:03.612Z"
+   "last_successful_verification_at": "2026-12-01T14:05:18.158Z"
   },
   {
    "id": "udi-waiting-times",
