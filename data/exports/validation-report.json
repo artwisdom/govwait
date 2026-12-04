@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:12:14.804Z",
+  "generated_at": "2026-12-04T14:10:49.153Z",
   "pass": true,
   "checks": [
     {
@@ -45,7 +45,7 @@
     {
       "name": "coverage-ircc-ptime",
       "pass": true,
-      "detail": "22884 observations (floor 1200)"
+      "detail": "24791 observations (floor 1200)"
     },
     {
       "name": "collection-active-ircc-ptime",
@@ -75,7 +75,7 @@
     {
       "name": "coverage-ircc-noncountry",
       "pass": true,
-      "detail": "228 observations (floor 15)"
+      "detail": "247 observations (floor 15)"
     },
     {
       "name": "collection-active-ircc-noncountry",
@@ -140,37 +140,37 @@
     {
       "name": "coverage-total",
       "pass": true,
-      "detail": "24944 total observations (floor 300)"
+      "detail": "26870 total observations (floor 300)"
     },
     {
       "name": "staleness-ircc-ptime",
       "pass": true,
-      "detail": "latest effective_date 2026-11-25 is 6d old (max 45)"
+      "detail": "latest effective_date 2026-12-02 is 2d old (max 45)"
     },
     {
       "name": "staleness-ircc-forward-looking",
       "pass": true,
-      "detail": "latest effective_date 2026-11-17 is 14d old (max 62)"
+      "detail": "latest effective_date 2026-11-17 is 17d old (max 62)"
     },
     {
       "name": "staleness-govuk-visa-times",
       "pass": true,
-      "detail": "latest effective_date 2026-09-09 is 83d old (max 120)"
+      "detail": "latest effective_date 2026-09-09 is 86d old (max 120)"
     },
     {
       "name": "staleness-ircc-noncountry",
       "pass": true,
-      "detail": "latest effective_date 2026-11-25 is 6d old (max 45)"
+      "detail": "latest effective_date 2026-12-02 is 2d old (max 45)"
     },
     {
       "name": "staleness-govuk-inuk-times",
       "pass": true,
-      "detail": "latest effective_date 2026-09-09 is 83d old (max 500)"
+      "detail": "latest effective_date 2026-09-09 is 86d old (max 500)"
     },
     {
       "name": "volatility-guard",
       "pass": true,
-      "detail": "11 >10x jumps flagged for review",
+      "detail": "13 >10x jumps flagged for review",
       "flagged": [
         {
           "entity_id": "nz-permanent-resident-visa--p80",
@@ -226,6 +226,16 @@
           "entity_id": "ca-visitor-visa--wb",
           "v1": 1,
           "v2": 69
+        },
+        {
+          "entity_id": "ca-visitor-visa--ps",
+          "v1": 30,
+          "v2": 1001
+        },
+        {
+          "entity_id": "ca-visitor-visa--wb",
+          "v1": 30,
+          "v2": 1001
         }
       ]
     },

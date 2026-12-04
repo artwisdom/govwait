@@ -10,14 +10,14 @@
  "source_collection_status": "active",
  "source_collection_status_since": null,
  "source_collection_status_note": null,
- "source_last_verified_at": "2026-12-01T14:05:18.158Z",
+ "source_last_verified_at": "2026-12-04T14:03:52.849Z",
  "latest": {
-  "value_raw": "70 days",
-  "value_days": 70,
+  "value_raw": "56 days",
+  "value_days": 56,
   "unit_original": "days",
   "status": "ok",
-  "effective_date": "2026-11-25",
-  "retrieved_at": "2026-11-27T14:04:03.597Z",
+  "effective_date": "2026-12-02",
+  "retrieved_at": "2026-12-04T14:03:52.838Z",
   "source_url": "https://www.canada.ca/content/dam/ircc/documents/json/data-ptime-en.json",
   "confidence": "official"
  },
@@ -128,6 +128,15 @@
    "status": "ok",
    "effective_date": "2026-11-25",
    "retrieved_at": "2026-11-27T14:04:03.597Z",
+   "source_url": "https://www.canada.ca/content/dam/ircc/documents/json/data-ptime-en.json"
+  },
+  {
+   "value_raw": "56 days",
+   "value_days": 56,
+   "unit_original": "days",
+   "status": "ok",
+   "effective_date": "2026-12-02",
+   "retrieved_at": "2026-12-04T14:03:52.838Z",
    "source_url": "https://www.canada.ca/content/dam/ircc/documents/json/data-ptime-en.json"
   }
  ],

@@ -3,7 +3,7 @@
  "service_name": "Privately sponsored refugees — Quebec",
  "jurisdiction": "CA",
  "count": 1,
- "generated_at": "2026-12-01T14:12:15.042Z",
+ "generated_at": "2026-12-04T14:10:49.357Z",
  "records": [
   {
    "entity_id": "ca-privately-sponsored-refugees-quebec",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-01T14:05:21.198Z",
+   "source_last_verified_at": "2026-12-04T14:03:54.845Z",
    "latest": {
     "value_raw": "About 52 months",
     "value_days": 1582.88,
