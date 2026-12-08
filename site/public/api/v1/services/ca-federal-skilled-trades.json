@@ -3,7 +3,7 @@
  "service_name": "Federal Skilled Trades (Express Entry)",
  "jurisdiction": "CA",
  "count": 1,
- "generated_at": "2026-12-04T14:10:49.357Z",
+ "generated_at": "2026-12-08T14:10:52.710Z",
  "records": [
   {
    "entity_id": "ca-federal-skilled-trades",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-04T14:03:58.833Z",
+   "source_last_verified_at": "2026-12-08T14:04:03.560Z",
    "latest": {
     "value_raw": "Not enough data",
     "value_days": null,
