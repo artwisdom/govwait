@@ -3,7 +3,7 @@
  "service_name": "Child of a Worker Visitor Visa — 50% processed",
  "jurisdiction": "NZ",
  "count": 2,
- "generated_at": "2026-12-08T14:10:52.710Z",
+ "generated_at": "2026-12-11T14:12:07.552Z",
  "records": [
   {
    "entity_id": "nz-child-of-a-worker-visitor-visa--p50",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-08T14:10:52.184Z",
+   "source_last_verified_at": "2026-12-11T14:12:07.177Z",
    "latest": {
     "value_raw": "25 working days",
     "value_days": 25,
@@ -41,7 +41,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-08T14:10:52.184Z",
+   "source_last_verified_at": "2026-12-11T14:12:07.177Z",
    "latest": {
     "value_raw": "51 working days",
     "value_days": 51,

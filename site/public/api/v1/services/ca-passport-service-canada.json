@@ -3,7 +3,7 @@
  "service_name": "Passport (Service Canada Centre or by mail)",
  "jurisdiction": "CA",
  "count": 1,
- "generated_at": "2026-12-08T14:10:52.710Z",
+ "generated_at": "2026-12-11T14:12:07.552Z",
  "records": [
   {
    "entity_id": "ca-passport-service-canada",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-08T14:04:05.605Z",
+   "source_last_verified_at": "2026-12-11T14:05:20.933Z",
    "latest": {
     "value_raw": "up to 17 weeks, plus mail time",
     "value_days": 119,

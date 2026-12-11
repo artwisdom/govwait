@@ -3,7 +3,7 @@
  "service_name": "Senior or Specialist Worker (Work visas for an overseas employer, applying inside the UK)",
  "jurisdiction": "GB",
  "count": 1,
- "generated_at": "2026-12-08T14:10:52.710Z",
+ "generated_at": "2026-12-11T14:12:07.552Z",
  "records": [
   {
    "entity_id": "gb-in-uk-work-visas-for-an-overseas-employer--senior-or-specialist-worker",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-08T14:04:11.999Z",
+   "source_last_verified_at": "2026-12-11T14:05:27.109Z",
    "latest": {
     "value_raw": "8 weeks",
     "value_days": 56,

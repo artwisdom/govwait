@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T14:10:52.710Z",
+  "generated_at": "2026-12-11T14:12:07.552Z",
   "entities": 2314,
-  "observations": 26768,
-  "forward_looking_estimates": 14680,
-  "forward_looking_snapshots": 4,
+  "observations": 28788,
+  "forward_looking_estimates": 18415,
+  "forward_looking_snapshots": 5,
   "jurisdictions": [
     "CA",
     "GB",
@@ -37,22 +37,22 @@
       "name": "New Zealand visa application processing times",
       "collection_status": "active",
       "collection_status_since": null,
-      "observations": 1444,
-      "latest_effective_date": "2026-11-20"
+      "observations": 1510,
+      "latest_effective_date": "2026-12-11"
     },
     "ircc-forward-looking": {
       "name": "IRCC forward-looking processing times and in-queue estimates",
       "collection_status": "active",
       "collection_status_since": null,
-      "observations": 112,
-      "latest_effective_date": "2026-11-17"
+      "observations": 140,
+      "latest_effective_date": "2026-12-07"
     },
     "ircc-noncountry": {
       "name": "IRCC processing times (non-country categories)",
       "collection_status": "active",
       "collection_status_since": null,
-      "observations": 247,
-      "latest_effective_date": "2026-12-02"
+      "observations": 266,
+      "latest_effective_date": "2026-12-09"
     },
     "ircc-passport": {
       "name": "Canadian passport processing times",
@@ -65,8 +65,8 @@
       "name": "IRCC Check Processing Times data",
       "collection_status": "active",
       "collection_status_since": null,
-      "observations": 24791,
-      "latest_effective_date": "2026-12-02"
+      "observations": 26698,
+      "latest_effective_date": "2026-12-09"
     },
     "udi-waiting-times": {
       "name": "Norway immigration waiting times",

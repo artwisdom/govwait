@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T14:10:52.401Z",
+  "generated_at": "2026-12-11T14:12:07.315Z",
   "pass": true,
   "checks": [
     {
@@ -30,12 +30,12 @@
     {
       "name": "forward-current-coverage",
       "pass": true,
-      "detail": "112 headline forward-looking estimates (floor 28)"
+      "detail": "140 headline forward-looking estimates (floor 28)"
     },
     {
       "name": "forward-cohort-coverage",
       "pass": true,
-      "detail": "14568 application-month estimates (floor 3500)"
+      "detail": "18275 application-month estimates (floor 3500)"
     },
     {
       "name": "value-range",
@@ -45,7 +45,7 @@
     {
       "name": "coverage-ircc-ptime",
       "pass": true,
-      "detail": "24791 observations (floor 1200)"
+      "detail": "26698 observations (floor 1200)"
     },
     {
       "name": "collection-active-ircc-ptime",
@@ -65,7 +65,7 @@
     {
       "name": "coverage-ircc-forward-looking",
       "pass": true,
-      "detail": "112 observations (floor 28)"
+      "detail": "140 observations (floor 28)"
     },
     {
       "name": "collection-active-ircc-forward-looking",
@@ -75,7 +75,7 @@
     {
       "name": "coverage-ircc-noncountry",
       "pass": true,
-      "detail": "247 observations (floor 15)"
+      "detail": "266 observations (floor 15)"
     },
     {
       "name": "collection-active-ircc-noncountry",
@@ -115,7 +115,7 @@
     {
       "name": "coverage-inz-processing-times",
       "pass": true,
-      "detail": "1546 observations (floor 240)"
+      "detail": "1612 observations (floor 240)"
     },
     {
       "name": "collection-active-inz-processing-times",
@@ -140,32 +140,32 @@
     {
       "name": "coverage-total",
       "pass": true,
-      "detail": "26870 total observations (floor 300)"
+      "detail": "28890 total observations (floor 300)"
     },
     {
       "name": "staleness-ircc-ptime",
       "pass": true,
-      "detail": "latest effective_date 2026-12-02 is 6d old (max 45)"
+      "detail": "latest effective_date 2026-12-09 is 2d old (max 45)"
     },
     {
       "name": "staleness-ircc-forward-looking",
       "pass": true,
-      "detail": "latest effective_date 2026-11-17 is 21d old (max 62)"
+      "detail": "latest effective_date 2026-12-07 is 4d old (max 62)"
     },
     {
       "name": "staleness-govuk-visa-times",
       "pass": true,
-      "detail": "latest effective_date 2026-09-09 is 90d old (max 120)"
+      "detail": "latest effective_date 2026-09-09 is 93d old (max 120)"
     },
     {
       "name": "staleness-ircc-noncountry",
       "pass": true,
-      "detail": "latest effective_date 2026-12-02 is 6d old (max 45)"
+      "detail": "latest effective_date 2026-12-09 is 2d old (max 45)"
     },
     {
       "name": "staleness-govuk-inuk-times",
       "pass": true,
-      "detail": "latest effective_date 2026-09-09 is 90d old (max 500)"
+      "detail": "latest effective_date 2026-09-09 is 93d old (max 500)"
     },
     {
       "name": "volatility-guard",
