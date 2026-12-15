@@ -3,7 +3,7 @@
  "service_name": "Amendment of an immigration record",
  "jurisdiction": "CA",
  "count": 1,
- "generated_at": "2026-12-11T14:12:07.552Z",
+ "generated_at": "2026-12-15T14:12:18.727Z",
  "records": [
   {
    "entity_id": "ca-amend-immigration-record",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-11T14:05:18.895Z",
+   "source_last_verified_at": "2026-12-15T14:05:30.714Z",
    "latest": {
     "value_raw": "19 weeks",
     "value_days": 133,
