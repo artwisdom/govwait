@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:12:18.727Z",
+ "generated_at": "2026-12-18T14:10:51.524Z",
  "entities": {
   "ca-amend-immigration-record": [
    {
@@ -249643,6 +249643,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:35.210Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:56.224Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-academic-visitor-visa--p80": [
@@ -249680,6 +249689,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:35.210Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:56.224Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -249876,6 +249894,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:38.211Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "37 working days",
+    "value_days": 37,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:59.089Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-active-investor-plus-visa--p80": [
@@ -249904,6 +249931,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:38.211Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "92 working days",
+    "value_days": 92,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:59.089Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -249943,6 +249979,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:41.285Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:02.190Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-adoption-pre-citizenship-visitor-visa--p80": [
@@ -249980,6 +250025,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:41.285Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:02.190Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -250019,6 +250073,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:44.222Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:05.158Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-adoption-visitor-visa--p80": [
@@ -250056,6 +250119,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:44.222Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:05.158Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -250095,6 +250167,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:47.264Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:08.097Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-antarctic-traveller-visitor-visa--p80": [
@@ -250132,6 +250213,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:47.264Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:08.097Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -250328,6 +250418,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:53.270Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:14.123Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-arts-and-music-festival-visitor-visa--p80": [
@@ -250365,6 +250464,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:53.270Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:14.123Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -251144,6 +251252,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:08.267Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:29.180Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-child-of-a-new-zealander-visitor-visa--p80": [
@@ -251182,6 +251299,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:08.267Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:29.180Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-child-of-a-student-visitor-visa--p50": [
@@ -251210,6 +251336,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:11.275Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "17 working days",
+    "value_days": 17,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:32.110Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -251249,6 +251384,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:11.275Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "56 working days",
+    "value_days": 56,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:32.110Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-child-of-a-worker-visitor-visa--p50": [
@@ -251277,6 +251421,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:14.272Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "17 working days",
+    "value_days": 17,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:35.123Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -251316,6 +251469,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:14.272Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "56 working days",
+    "value_days": 56,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:35.123Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-child-of-military-visitor-visa--p50": [
@@ -251344,6 +251506,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:17.259Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "17 working days",
+    "value_days": 17,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:38.088Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -251382,6 +251553,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:17.259Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "56 working days",
+    "value_days": 56,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:38.088Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -251578,6 +251758,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:23.262Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:44.151Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-china-skilled-workers-visa--p80": [
@@ -251615,6 +251804,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:23.262Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:44.151Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -251654,6 +251852,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:26.257Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:47.200Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-china-special-work-visa--p80": [
@@ -251691,6 +251898,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:26.257Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:47.200Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -251887,6 +252103,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:32.268Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:53.218Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-crew-joining-a-ship-or-plane-visitor-visa--p80": [
@@ -251924,6 +252149,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:32.268Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:53.218Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -252120,6 +252354,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:38.231Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "14 working days",
+    "value_days": 14,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:59.253Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-culturally-arranged-marriage-visitor-visa--p80": [
@@ -252157,6 +252400,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:38.231Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "32 working days",
+    "value_days": 32,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:05:59.253Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -252501,6 +252753,15 @@
     "effective_date": "2026-10-09",
     "retrieved_at": "2026-10-09T19:12:47.125Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "140 working days",
+    "value_days": 140,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:08.253Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-dependent-child-resident-visa--p80": [
@@ -252538,6 +252799,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:46.784Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "164 working days",
+    "value_days": 164,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:08.253Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -252577,6 +252847,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:50.275Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "22 working days",
+    "value_days": 22,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:11.270Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-dependent-child-student-visa--p80": [
@@ -252605,6 +252884,15 @@
     "status": "ok",
     "effective_date": "2026-10-09",
     "retrieved_at": "2026-10-09T19:12:50.169Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "52 working days",
+    "value_days": 52,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:11.270Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -252644,6 +252932,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:53.221Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:14.269Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-dismissed-worker-visitor-visa--p80": [
@@ -252681,6 +252978,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:53.221Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:14.269Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -252720,6 +253026,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:56.295Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:17.281Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-domestic-staff-of-a-diplomat-work-visa--p80": [
@@ -252757,6 +253072,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:56.295Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:17.281Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -252825,6 +253149,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:06:58.827Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "31 working days",
+    "value_days": 31,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:20.190Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-entertainers-work-visa--p50": [
@@ -252853,6 +253186,15 @@
     "status": "ok",
     "effective_date": "2026-10-09",
     "retrieved_at": "2026-10-09T19:13:02.206Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "4 working days",
+    "value_days": 4,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:23.182Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -252891,6 +253233,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:01.888Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "9 working days",
+    "value_days": 9,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:23.182Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -253006,6 +253357,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:08.227Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:29.299Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-escort-of-medical-patients-visitor-visa--p80": [
@@ -253043,6 +253403,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:08.227Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:29.299Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -253230,6 +253599,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:14.282Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "4 working days",
+    "value_days": 4,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:35.235Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-exchange-student-visa--p80": [
@@ -253267,6 +253645,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:14.282Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "11 working days",
+    "value_days": 11,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:35.235Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -253334,6 +253721,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:05:20.256Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "31 working days",
+    "value_days": 31,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:41.111Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -253521,6 +253917,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:19.809Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "18 working days",
+    "value_days": 18,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:41.241Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-fishing-crew-work-visa--p80": [
@@ -253558,6 +253963,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:19.809Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "18 working days",
+    "value_days": 18,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:41.241Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -253794,6 +254208,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:28.851Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:50.250Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-german-law-student-visitor-visa--p80": [
@@ -253831,6 +254254,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:28.851Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:50.250Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -254027,6 +254459,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:35.242Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:56.284Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-global-impact-permanent-residence-visa--p80": [
@@ -254064,6 +254505,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:35.242Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:56.284Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -254103,6 +254553,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:38.299Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "15 working days",
+    "value_days": 15,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:59.167Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-group-visitor-visa--p80": [
@@ -254132,6 +254591,15 @@
     "effective_date": "2026-10-09",
     "retrieved_at": "2026-10-09T19:13:38.221Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "22 working days",
+    "value_days": 22,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:06:59.167Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-guardian-visitor-visa--p50": [
@@ -254160,6 +254628,15 @@
     "status": "ok",
     "effective_date": "2026-10-09",
     "retrieved_at": "2026-10-09T19:13:41.109Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "21 working days",
+    "value_days": 21,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:07:02.341Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -254198,6 +254675,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:40.806Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "37 working days",
+    "value_days": 37,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:07:02.341Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -254551,6 +255037,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:50.282Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:07:11.135Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-indonesia-special-work-visa--p80": [
@@ -254588,6 +255083,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:07:50.282Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:07:11.135Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -255255,6 +255759,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:04.841Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:07:26.169Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-japanese-interpreters-work-visa--p80": [
@@ -255292,6 +255805,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:04.841Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:07:26.169Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -256313,6 +256835,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:29.312Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:07:50.186Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-medical-treatment-visitor-visa--p80": [
@@ -256350,6 +256881,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:29.312Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:07:50.186Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -256900,6 +257440,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:44.273Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:05.184Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-occupational-registration-visitor-visa--p80": [
@@ -256937,6 +257486,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:44.273Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:05.184Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -256976,6 +257534,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:47.304Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "710 working days",
+    "value_days": 710,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:08.258Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-pacific-access-category-resident-visa--p80": [
@@ -257014,6 +257581,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:47.304Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "785 working days",
+    "value_days": 785,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:08.258Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-parent-and-grandparent-visitor-visa--p50": [
@@ -257043,6 +257619,15 @@
     "effective_date": "2026-10-09",
     "retrieved_at": "2026-10-09T19:14:50.165Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "59 working days",
+    "value_days": 59,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:11.196Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-parent-and-grandparent-visitor-visa--p80": [
@@ -257071,6 +257656,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:50.299Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "105 working days",
+    "value_days": 105,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:11.196Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -257182,6 +257776,15 @@
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:05:45.484Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "200 working days",
+    "value_days": 200,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:29.141Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-parent-resident-visa--p80": [
@@ -257292,6 +257895,15 @@
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:05:45.484Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "324 working days",
+    "value_days": 324,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:29.141Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-parent-retirement-resident-visa--p50": [
@@ -257330,6 +257942,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:53.268Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "247 working days",
+    "value_days": 247,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:14.216Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-parent-retirement-resident-visa--p80": [
@@ -257367,6 +257988,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:53.268Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "557 working days",
+    "value_days": 557,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:14.216Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -257468,6 +258098,15 @@
     "status": "ok",
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:05:48.488Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "156 working days",
+    "value_days": 156,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:32.122Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -257736,6 +258375,15 @@
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:05:51.402Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:35.210Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-partner-of-a-new-zealander-work-visa--p50": [
@@ -257773,6 +258421,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:56.304Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "14 working days",
+    "value_days": 14,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:17.218Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -257812,6 +258469,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:56.304Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "31 working days",
+    "value_days": 31,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:17.218Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-partner-of-a-student-visitor-visa--p50": [
@@ -257849,6 +258515,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:59.313Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:20.196Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -257888,6 +258563,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:08:59.313Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "39 working days",
+    "value_days": 39,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:20.196Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-partner-of-a-student-work-visa--p50": [
@@ -257925,6 +258609,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:02.339Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "14 working days",
+    "value_days": 14,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:23.233Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -258002,6 +258695,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:05.285Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:26.193Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-partner-of-a-worker-visitor-visa--p80": [
@@ -258039,6 +258741,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:05.285Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "39 working days",
+    "value_days": 39,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:26.193Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -258150,6 +258861,15 @@
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:05:54.400Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "10 working days",
+    "value_days": 10,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:38.152Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-partner-of-a-worker-work-visa--p80": [
@@ -258242,6 +258962,15 @@
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:05:54.400Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "23 working days",
+    "value_days": 23,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:38.152Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-partner-of-an-nz-scholarship-student-work-visa--p50": [
@@ -258279,6 +259008,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:08.283Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "14 working days",
+    "value_days": 14,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:29.163Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -258356,6 +259094,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:11.278Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:32.257Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-partner-of-military-visitor-visa--p80": [
@@ -258393,6 +259140,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:11.278Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "39 working days",
+    "value_days": 39,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:32.257Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -258432,6 +259188,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:14.362Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:35.205Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-partner-of-military-work-visa--p80": [
@@ -258469,6 +259234,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:14.362Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:35.205Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -258537,6 +259311,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:17.320Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "31 working days",
+    "value_days": 31,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:38.187Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-permanent-resident-visa--p50": [
@@ -258592,6 +259375,15 @@
     "status": "ok",
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:06:00.480Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "9 working days",
+    "value_days": 9,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:44.138Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -258826,6 +259618,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:23.311Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:44.188Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-philippines-special-work-visa--p80": [
@@ -258863,6 +259664,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:23.311Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:44.188Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -259059,6 +259869,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:29.320Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:50.277Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-pitcairn-islander-visitor-visa--p80": [
@@ -259096,6 +259915,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:29.320Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:50.277Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -259449,6 +260277,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:37.839Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:59.224Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-primary-sector-trainees-work-visa--p80": [
@@ -259486,6 +260323,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:37.839Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:08:59.224Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -259525,6 +260371,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:40.903Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:02.245Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-private-yacht-or-plane-visitor-visa--p80": [
@@ -259562,6 +260417,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:40.903Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:02.245Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -259650,6 +260514,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:47.331Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:08.198Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-refugee-claimant-visitor-visa--p80": [
@@ -259688,6 +260561,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:47.331Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:08.198Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-religious-worker-resident-visa--p50": [
@@ -259716,6 +260598,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:50.342Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "120 working days",
+    "value_days": 120,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:11.207Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -259755,6 +260646,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:50.342Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "136 working days",
+    "value_days": 136,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:11.207Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-religious-worker-work-visa--p50": [
@@ -259783,6 +260683,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:53.333Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "9 working days",
+    "value_days": 9,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:14.228Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -259822,6 +260731,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:53.333Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "22 working days",
+    "value_days": 22,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:14.228Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-republic-of-korea-special-work-visa--p50": [
@@ -259859,6 +260777,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:56.332Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:17.396Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -259898,6 +260825,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:56.332Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:17.396Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-samoan-quota-resident-visa--p50": [
@@ -259935,6 +260871,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:59.282Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "611 working days",
+    "value_days": 611,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:20.194Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -259974,6 +260919,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:09:59.282Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "849 working days",
+    "value_days": 849,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:20.194Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-second-or-subsequent-resident-visa--p50": [
@@ -259993,6 +260947,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:02.419Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "17 working days",
+    "value_days": 17,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:23.273Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -260032,6 +260995,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:02.419Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "51 working days",
+    "value_days": 51,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:23.273Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-short-term-entertainment-act-visitor-visa--p50": [
@@ -260070,6 +261042,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:05.288Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:26.207Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-short-term-entertainment-act-visitor-visa--p80": [
@@ -260107,6 +261088,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:05.288Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:26.207Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -260375,6 +261365,15 @@
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:06:03.438Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "113 working days",
+    "value_days": 113,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:47.130Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-skilled-migrant-category-resident-visa--p80": [
@@ -260484,6 +261483,15 @@
     "status": "ok",
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:06:03.438Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "140 working days",
+    "value_days": 140,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:47.130Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -260837,6 +261845,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:17.356Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:38.216Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-south-island-contribution-work-visa--p80": [
@@ -260874,6 +261891,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:17.356Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:38.216Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -261070,6 +262096,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:23.332Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "10 working days",
+    "value_days": 10,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:44.193Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-specific-purpose-work-visa--p80": [
@@ -261107,6 +262142,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:23.332Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "22 working days",
+    "value_days": 22,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:44.193Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -261146,6 +262190,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:26.338Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:47.217Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-sports-events-visitor-visa--p80": [
@@ -261183,6 +262236,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:26.338Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:47.217Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -261266,6 +262328,15 @@
     "status": "ok",
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:06:06.434Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "63 working days",
+    "value_days": 63,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:50.182Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -261359,6 +262430,15 @@
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:06:06.434Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "107 working days",
+    "value_days": 107,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:50.182Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-student-and-trainee-work-visa--p50": [
@@ -261396,6 +262476,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:29.339Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:50.196Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -261435,6 +262524,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:29.339Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:50.196Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-super-yachts-visitor-visa--p50": [
@@ -261473,6 +262571,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:31.893Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:53.196Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-super-yachts-visitor-visa--p80": [
@@ -261510,6 +262617,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:31.893Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:09:53.196Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -261836,6 +262952,15 @@
     "effective_date": "2026-08-23",
     "retrieved_at": "2026-08-23T21:08:25.017Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "14 working days",
+    "value_days": 14,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:02.265Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-talent-accredited-employer-work-visa--p80": [
@@ -261846,6 +262971,15 @@
     "status": "ok",
     "effective_date": "2026-08-23",
     "retrieved_at": "2026-08-23T21:08:25.017Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "14 working days",
+    "value_days": 14,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:02.265Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -261885,6 +263019,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:44.300Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:05.237Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-temporary-retirement-visitor-visa--p80": [
@@ -261922,6 +263065,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:44.300Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:05.237Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -261961,6 +263113,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:47.348Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:08.214Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-thai-chefs-work-visa--p80": [
@@ -261998,6 +263159,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:47.348Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:08.214Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -262214,6 +263384,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:53.338Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "7 working days",
+    "value_days": 7,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:14.212Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-transit-visa--p50": [
@@ -262280,6 +263459,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:10:56.304Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "4 working days",
+    "value_days": 4,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:17.233Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -262938,6 +264126,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:11:11.364Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "95 working days",
+    "value_days": 95,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:32.300Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-victims-of-family-violence-resident-visa--p80": [
@@ -262975,6 +264172,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:11:11.364Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "225 working days",
+    "value_days": 225,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:32.300Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -263014,6 +264220,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:11:14.327Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "11 working days",
+    "value_days": 11,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:35.256Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-victims-of-family-violence-work-visa--p80": [
@@ -263051,6 +264266,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:11:14.327Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "25 working days",
+    "value_days": 25,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:35.256Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -263090,6 +264314,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:11:17.317Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "24 working days",
+    "value_days": 24,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:38.220Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-vietnam-special-work-visa--p80": [
@@ -263127,6 +264360,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:11:17.317Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "44 working days",
+    "value_days": 44,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:38.220Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -263323,6 +264565,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:11:23.390Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "8 working days",
+    "value_days": 8,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:44.232Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-visiting-media-visitor-visa--p80": [
@@ -263361,6 +264612,15 @@
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:11:23.390Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "16 working days",
+    "value_days": 16,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:44.232Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-visitor-visa--p50": [
@@ -263389,6 +264649,15 @@
     "status": "ok",
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:05:36.398Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "7 working days",
+    "value_days": 7,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:20.179Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -263487,6 +264756,15 @@
     "status": "ok",
     "effective_date": "2026-11-06",
     "retrieved_at": "2026-11-06T14:11:29.312Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "9 working days",
+    "value_days": 9,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:10:50.306Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
@@ -263618,6 +264896,15 @@
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:06:09.447Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "73 working days",
+    "value_days": 73,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:53.144Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ],
   "nz-work-to-residence-visa--p80": [
@@ -263718,6 +265005,15 @@
     "status": "ok",
     "effective_date": "2026-12-11",
     "retrieved_at": "2026-12-11T14:06:09.447Z",
+    "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
+   },
+   {
+    "value_raw": "106 working days",
+    "value_days": 106,
+    "unit_original": "working days",
+    "status": "ok",
+    "effective_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T14:04:53.144Z",
     "source_url": "https://www.immigration.govt.nz/process-to-apply/waiting-for-a-visa/processing-a-visa-application/how-long-it-takes-to-process-an-application/check-visa-application-processing-time/"
    }
   ]
