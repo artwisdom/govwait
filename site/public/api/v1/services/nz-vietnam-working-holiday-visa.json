@@ -3,7 +3,7 @@
  "service_name": "Vietnam Working Holiday Visa — 50% processed",
  "jurisdiction": "NZ",
  "count": 2,
- "generated_at": "2026-12-18T14:10:51.524Z",
+ "generated_at": "2026-12-22T14:11:24.420Z",
  "records": [
   {
    "entity_id": "nz-vietnam-working-holiday-visa--p50",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:10:51.053Z",
+   "source_last_verified_at": "2026-12-22T14:11:24.046Z",
    "latest": {
     "value_raw": "10 working days",
     "value_days": 10,
@@ -41,7 +41,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:10:51.053Z",
+   "source_last_verified_at": "2026-12-22T14:11:24.046Z",
    "latest": {
     "value_raw": "24 working days",
     "value_days": 24,

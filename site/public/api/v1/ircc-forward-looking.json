@@ -1,7 +1,7 @@
 {
  "name": "IRCC forward-looking processing times",
  "description": "Current new-application projections plus application-month cohort estimates. Cohort months are submission dates within each IRCC snapshot, not historical publication dates.",
- "generated_at": "2026-12-18T14:10:51.524Z",
+ "generated_at": "2026-12-22T14:11:24.420Z",
  "count": 28,
  "programs": [
   {
@@ -16,7 +16,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 25 months",
     "value_days": 761,
@@ -6574,7 +6574,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 6 months",
     "value_days": 182.64,
@@ -13132,7 +13132,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 71 months",
     "value_days": 2161.24,
@@ -19690,7 +19690,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 35 months",
     "value_days": 1065.4,
@@ -26498,7 +26498,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 12 months",
     "value_days": 365.28,
@@ -34956,7 +34956,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 9 months",
     "value_days": 273.96,
@@ -41514,7 +41514,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 13 months",
     "value_days": 395.72,
@@ -48072,7 +48072,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 8 months",
     "value_days": 243.52,
@@ -54630,7 +54630,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "More than 10 years",
     "value_days": 3652.5,
@@ -61188,7 +61188,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "More than 10 years",
     "value_days": 3652.5,
@@ -67746,7 +67746,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 24 months",
     "value_days": 730.56,
@@ -74304,7 +74304,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 59 months",
     "value_days": 1795.96,
@@ -80862,7 +80862,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 38 months",
     "value_days": 1156.72,
@@ -87420,7 +87420,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 50 months",
     "value_days": 1522,
@@ -93978,7 +93978,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 47 months",
     "value_days": 1430.68,
@@ -100536,7 +100536,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "More than 10 years",
     "value_days": 3652.5,
@@ -107094,7 +107094,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 11 months",
     "value_days": 334.84,
@@ -113652,7 +113652,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "More than 10 years",
     "value_days": 3652.5,
@@ -120210,7 +120210,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 7 months",
     "value_days": 213.08,
@@ -126768,7 +126768,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 13 months",
     "value_days": 395.72,
@@ -133326,7 +133326,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 72 months",
     "value_days": 2191.68,
@@ -139884,7 +139884,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "11 months",
     "value_days": 334.84,
@@ -146442,7 +146442,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "More than 10 years",
     "value_days": 3652.5,
@@ -153000,7 +153000,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 27 months",
     "value_days": 821.88,
@@ -159558,7 +159558,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 33 months",
     "value_days": 1004.52,
@@ -166116,7 +166116,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 18 months",
     "value_days": 547.92,
@@ -172674,7 +172674,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 34 months",
     "value_days": 1034.96,
@@ -179232,7 +179232,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "More than 10 years",
     "value_days": 3652.5,

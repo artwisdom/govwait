@@ -3,7 +3,7 @@
  "service_name": "Caregivers (all programs)",
  "jurisdiction": "CA",
  "count": 1,
- "generated_at": "2026-12-18T14:10:51.524Z",
+ "generated_at": "2026-12-22T14:11:24.420Z",
  "records": [
   {
    "entity_id": "ca-caregivers",
@@ -17,7 +17,7 @@
    "source_collection_status": "active",
    "source_collection_status_since": null,
    "source_collection_status_note": null,
-   "source_last_verified_at": "2026-12-18T14:04:00.396Z",
+   "source_last_verified_at": "2026-12-22T14:04:30.774Z",
    "latest": {
     "value_raw": "About 71 months",
     "value_days": 2161.24,
